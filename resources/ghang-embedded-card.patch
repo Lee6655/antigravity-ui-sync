@@ -1,0 +1,1354 @@
+diff --git c/quota-bar.css w/quota-bar.css
+index cf58e54..6115dfe 100644
+--- c/quota-bar.css
++++ w/quota-bar.css
+@@ -656,7 +656,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   transform: none !important;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-head {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-head {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+@@ -664,7 +664,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   margin-bottom: 10px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-title-wrap {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-title-wrap {
+   display: flex;
+   align-items: center;
+   gap: 6px;
+@@ -672,13 +672,13 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   flex-wrap: wrap;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-title {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-title {
+   font-size: 12.5px;
+   font-weight: 600;
+   color: var(--ag-qb-text);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tier-badge {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tier-badge {
+   display: inline-flex;
+   align-items: center;
+   padding: 1px 6px;
+@@ -690,7 +690,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   letter-spacing: 0.02em;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-acct-mask {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-acct-mask {
+   font-size: 10.5px;
+   color: var(--ag-qb-muted);
+   overflow: hidden;
+@@ -699,7 +699,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   max-width: 140px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-icon-btn {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-icon-btn {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+@@ -715,7 +715,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   transition: background-color 120ms ease, color 120ms ease;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-icon-btn:hover {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-icon-btn:hover {
+   background: var(--ag-qb-pill-hover-bg);
+   color: var(--ag-qb-text);
+ }
+@@ -730,13 +730,13 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   animation: ag-qb-spin 0.8s linear infinite;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-pool-list {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-pool-list {
+   display: flex;
+   flex-direction: column;
+   gap: 9px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-pool-card {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-pool-card {
+   padding: 8px 10px;
+   border-radius: 8px;
+   border: 1px solid var(--ag-qb-border);
+@@ -746,11 +746,11 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   gap: 6px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-pool-card[data-active="1"] {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-pool-card[data-active="1"] {
+   border-color: var(--ag-qb-border-hover);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-pool-head {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-pool-head {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+@@ -759,7 +759,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   font-weight: 600;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-active-tag {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-active-tag {
+   font-size: 10px;
+   font-weight: 600;
+   padding: 1px 6px;
+@@ -768,13 +768,13 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   color: var(--ag-qb-badge-text);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-row {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-row {
+   display: flex;
+   flex-direction: column;
+   gap: 3px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-top {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-top {
+   display: flex;
+   align-items: baseline;
+   justify-content: space-between;
+@@ -782,27 +782,27 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   font-size: 11px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-k {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-k {
+   color: var(--ag-qb-muted);
+   font-weight: 500;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-v {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-v {
+   color: var(--ag-qb-text);
+   font-weight: 600;
+   font-variant-numeric: tabular-nums;
+   font-size: 11px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-v[data-level="warn"] {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-v[data-level="warn"] {
+   color: var(--ag-qb-warn);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-v[data-level="crit"] {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-v[data-level="crit"] {
+   color: var(--ag-qb-crit);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-track {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-track {
+   width: 100%;
+   height: 5px;
+   border-radius: 999px;
+@@ -810,25 +810,25 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   overflow: hidden;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-detail-reset {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-detail-reset {
+   font-size: 10.5px;
+   line-height: 1.3;
+   color: var(--ag-qb-muted);
+   font-variant-numeric: tabular-nums;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-grid {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-grid {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 8px;
+   margin-top: 2px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-grid[data-cols="1"] {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-grid[data-cols="1"] {
+   grid-template-columns: 1fr;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-cell {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-cell {
+   display: flex;
+   align-items: center;
+   gap: 8px;
+@@ -836,7 +836,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   padding: 3px 2px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-meta {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-meta {
+   display: flex;
+   flex-direction: column;
+   gap: 1px;
+@@ -844,7 +844,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   flex: 1 1 auto;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-label {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-label {
+   font-size: 10.5px;
+   color: var(--ag-qb-muted);
+   line-height: 1.25;
+@@ -853,7 +853,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   text-overflow: ellipsis;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-pct {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-pct {
+   font-size: 12.5px;
+   font-weight: 600;
+   font-variant-numeric: tabular-nums;
+@@ -861,15 +861,15 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   line-height: 1.25;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-pct[data-level="warn"] {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-pct[data-level="warn"] {
+   color: var(--ag-qb-warn);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-pct[data-level="crit"] {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-pct[data-level="crit"] {
+   color: var(--ag-qb-crit);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-ring-reset {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-ring-reset {
+   font-size: 10px;
+   color: var(--ag-qb-muted);
+   font-variant-numeric: tabular-nums;
+@@ -879,14 +879,14 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   text-overflow: ellipsis;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-empty {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-empty {
+   padding: 12px 8px;
+   text-align: center;
+   color: var(--ag-qb-muted);
+   font-size: 11.5px;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-foot {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-foot {
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+@@ -898,14 +898,14 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   color: var(--ag-qb-muted);
+ }
+ 
+-#ag-quota-tooltip .ag-qb-tt-actions {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-tt-actions {
+   display: inline-flex;
+   align-items: center;
+   gap: 6px;
+   flex-shrink: 0;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-link-btn {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-link-btn {
+   border: 1px solid var(--ag-qb-border);
+   background: transparent;
+   color: var(--ag-qb-text);
+@@ -918,7 +918,7 @@ html[data-ag-preset="native"]:not([data-ag-theme-mode="dark"]) body:not(.dark) {
+   transition: background-color 120ms ease, border-color 120ms ease;
+ }
+ 
+-#ag-quota-tooltip .ag-qb-link-btn:hover {
++:is(#ag-quota-tooltip, #ag-sidebar-quota-btn[data-embedded-card="1"]) .ag-qb-link-btn:hover {
+   background: var(--ag-qb-pill-hover-bg);
+   border-color: var(--ag-qb-border-hover);
+ }
+@@ -1176,3 +1176,177 @@ html:is([data-ag-preset="absolutely"], [data-ag-preset="claude-desktop-purewhite
+   box-shadow: none;
+   transform: none;
+ }
++
++/* Scaled-down embedded detail card inside bottom-left sidebar */
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"],
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"]:hover {
++  display: flex;
++  flex-direction: column;
++  align-items: stretch;
++  gap: 0;
++  padding: 7px 8px;
++  border-radius: 9px;
++  border: 1px solid var(--ag-qb-border);
++  background: var(--ag-qb-tt-bg);
++  color: var(--ag-qb-text);
++  box-shadow: none;
++  transform: none;
++  cursor: default;
++  font-size: 10.5px;
++  line-height: 1.3;
++  -webkit-font-smoothing: antialiased;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-head {
++  gap: 4px;
++  margin-bottom: 6px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-title-wrap {
++  gap: 4px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-title {
++  font-size: 11px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tier-badge {
++  font-size: 9px;
++  padding: 1px 5px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-acct-mask {
++  display: none;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-icon-btn {
++  width: 20px;
++  height: 20px;
++  border-radius: 5px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-pool-list {
++  gap: 5px;
++  max-height: 290px;
++  overflow-y: auto;
++  scrollbar-width: thin;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-pool-card {
++  padding: 6px 7px;
++  border-radius: 7px;
++  gap: 4px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-pool-head {
++  font-size: 10.5px;
++  gap: 4px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-active-tag {
++  font-size: 9px;
++  padding: 1px 5px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-detail-row {
++  gap: 2px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-detail-top {
++  gap: 4px;
++  font-size: 10px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-detail-v {
++  font-size: 10px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-detail-track {
++  height: 4px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-detail-reset {
++  font-size: 9.5px;
++  line-height: 1.2;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-ring-grid {
++  gap: 5px;
++  margin-top: 1px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-ring-cell {
++  gap: 5px;
++  padding: 2px 1px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-ring-label {
++  font-size: 9.5px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-ring-pct {
++  font-size: 11px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-ring-reset {
++  font-size: 9px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-empty {
++  padding: 8px 4px;
++  font-size: 10px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-foot {
++  margin-top: 6px;
++  padding-top: 6px;
++  gap: 4px;
++  font-size: 9.5px;
++  flex-wrap: wrap;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-tt-actions {
++  gap: 4px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-embedded-card="1"] .ag-qb-link-btn {
++  padding: 2px 6px;
++  font-size: 9.5px;
++  border-radius: 5px;
++}
++
++#ag-sidebar-quota-wrap:not([data-compact="1"]) #ag-sidebar-quota-btn[data-style="compact"][data-multi="1"] {
++  flex-direction: column;
++  align-items: stretch;
++  gap: 3px;
++  height: auto;
++  padding-top: 5px;
++  padding-bottom: 5px;
++}
++
++#ag-sidebar-quota-wrap .ag-qb-compact-row {
++  display: flex;
++  align-items: center;
++  gap: 6px;
++  width: 100%;
++  min-width: 0;
++}
++
++#ag-sidebar-quota-wrap .ag-qb-compact-mini-ring {
++  display: inline-flex;
++  align-items: center;
++  justify-content: center;
++  flex: 0 0 auto;
++}
++
++#ag-sidebar-quota-wrap .ag-qb-compact-pool {
++  flex: 0 0 auto;
++  max-width: 78px;
++  font-size: 0.92em;
++  font-weight: 500;
++  color: inherit;
++  opacity: 0.86;
++  white-space: nowrap;
++  overflow: hidden;
++  text-overflow: ellipsis;
++}
+diff --git c/quota-bar.js w/quota-bar.js
+index 79b0b0b..83b6dab 100644
+--- c/quota-bar.js
++++ w/quota-bar.js
+@@ -682,6 +682,56 @@
+       needsCookieBackfill: false
+     };
+   }
++
++  function orderSidebarGroups(groups) {
++    if (!Array.isArray(groups) || groups.length === 0) return [];
++    const globalGroup = findGlobalGroup(groups);
++    const ordered = [];
++    if (globalGroup) ordered.push(globalGroup);
++    for (let i = 0; i < groups.length; i++) {
++      const g = groups[i];
++      if (!g || g === globalGroup || ordered.includes(g)) continue;
++      ordered.push(g);
++    }
++    return ordered;
++  }
++
++  function collectGroupDisplayBuckets(group, isZh = true) {
++    if (!group || !Array.isArray(group.buckets)) return [];
++    const out = [];
++    const bWk = getBucketByWindow(group, 'weekly');
++    const b5h = getBucketByWindow(group, '5h');
++    if (bWk) {
++      out.push({
++        bucket: bWk,
++        windowKey: 'weekly',
++        label: isZh ? '周限额' : 'Weekly',
++        pct: calcRemainingPct(bWk.remainingFraction, false),
++        resetSec: bWk.resetSec ?? null
++      });
++    }
++    if (b5h) {
++      out.push({
++        bucket: b5h,
++        windowKey: '5h',
++        label: isZh ? '5h限额' : '5h',
++        pct: calcRemainingPct(b5h.remainingFraction, false),
++        resetSec: b5h.resetSec ?? null
++      });
++    }
++    for (let k = 0; k < group.buckets.length; k++) {
++      const b = group.buckets[k];
++      if (!b || b === bWk || b === b5h) continue;
++      out.push({
++        bucket: b,
++        windowKey: String(b.window || b.bucketId || 'limit'),
++        label: b.displayName || b.bucketId || (isZh ? '限额' : 'Limit'),
++        pct: calcRemainingPct(b.remainingFraction, false),
++        resetSec: b.resetSec ?? null
++      });
++    }
++    return out;
++  }
+   /* QUOTA_BAR_LOGIC_END */
+ 
+   const SETTINGS_UI_STRINGS = {
+@@ -1956,17 +2006,21 @@
+   function bindTriggerInteraction(el, anchorKind) {
+     if (el.__ag_qb_bound) return;
+     el.__ag_qb_bound = true;
++    const isEmbeddedSidebar = () => anchorKind === 'sidebar' && el.getAttribute('data-embedded-card') === '1';
+     el.addEventListener('click', (ev) => {
++      if (isEmbeddedSidebar()) return;
+       if (ev?.target instanceof Element && ev.target.closest('.ag-qb-compact-ring-btn')) return;
+       handleTriggerClick(el, anchorKind, ev);
+     });
+     el.addEventListener('keydown', (ev) => {
++      if (isEmbeddedSidebar()) return;
+       if (ev?.target instanceof Element && ev.target.closest('.ag-qb-compact-ring-btn')) return;
+       if (ev.key === 'Enter' || ev.key === ' ') {
+         handleTriggerClick(el, anchorKind, ev);
+       }
+     });
+     el.addEventListener('mouseenter', () => {
++      if (isEmbeddedSidebar()) return;
+       if (tooltipOpen && tooltipPinned && tooltipAnchorKind === anchorKind) {
+         cancelHoverClose();
+         return;
+@@ -1977,6 +2031,7 @@
+       }
+     });
+     el.addEventListener('mouseleave', () => {
++      if (isEmbeddedSidebar()) return;
+       if (!tooltipPinned) {
+         scheduleHoverClose();
+       }
+@@ -2105,6 +2160,7 @@
+     const isZh = isZhLang();
+     const stylePref = getStylePref();
+     const clickPref = getClickPref();
++    const prefer5h = getReset5hPref();
+     wrap.setAttribute('data-style-mode', stylePref);
+     wrap.setAttribute('data-ui-skin', getUpstreamSkinPref() ? 'upstream' : 'local');
+     btn.setAttribute('data-style', stylePref);
+@@ -2112,12 +2168,21 @@
+     else btn.removeAttribute('data-loading');
+ 
+     const nowMs = Date.now();
+-    const globalGroup = findGlobalGroup(quotaState.groups);
++    const orderedGroups = orderSidebarGroups(quotaState.groups);
++    const globalGroup = orderedGroups[0] || null;
++    const hasMultiPools = orderedGroups.length > 1;
++    const activeGroup = matchGroupForModel(
++      quotaState.groups,
++      activeModelLabel || readActiveModelName(),
++      globalGroup
++    );
++    if (hasMultiPools && stylePref === 'compact' && !sidebarCompact) btn.setAttribute('data-multi', '1');
++    else btn.removeAttribute('data-multi');
++
+     const weekBucket = getBucketByWindow(globalGroup, 'weekly');
+     const fiveBucket = getBucketByWindow(globalGroup, '5h');
+     const remWeekly = weekBucket ? calcRemainingPct(weekBucket.remainingFraction, false) : null;
+     const rem5h = fiveBucket ? calcRemainingPct(fiveBucket.remainingFraction, false) : null;
+-    const reset5hSec = fiveBucket?.resetSec ?? null;
+ 
+     const actionHint =
+       clickPref === 'refresh'
+@@ -2131,7 +2196,16 @@
+           : isZh
+             ? '点击查看详情'
+             : 'Click for details';
+-    const ariaSummary = `${isZh ? '全局配额' : 'Global Quota'} · 5h ${rem5h ?? '--'}% · ${isZh ? '周' : 'Weekly'} ${remWeekly ?? '--'}% (${actionHint})`;
++    const ariaSummary = hasMultiPools
++      ? `${orderedGroups
++          .map((g) => {
++            const pName = formatShortGroupName(g.displayName);
++            const items = collectGroupDisplayBuckets(g, isZh);
++            const parts = items.map((it) => `${it.label} ${it.pct ?? '--'}%`);
++            return `${pName} ${parts.join(' ')}`.trim();
++          })
++          .join(' | ')} (${actionHint})`
++      : `${isZh ? '全局配额' : 'Global Quota'} · 5h ${rem5h ?? '--'}% · ${isZh ? '周' : 'Weekly'} ${remWeekly ?? '--'}% (${actionHint})`;
+     btn.setAttribute('aria-label', ariaSummary);
+     if (sidebarCompact) {
+       btn.setAttribute('title', ariaSummary);
+@@ -2143,6 +2217,9 @@
+ 
+     btn.replaceChildren();
+     if (sidebarCompact) {
++      btn.removeAttribute('data-embedded-card');
++      btn.setAttribute('role', 'button');
++      btn.setAttribute('tabindex', '0');
+       resetSidebarBtnInlineStyle(btn);
+       wrap.setAttribute('data-compact', '1');
+       btn.appendChild(
+@@ -2152,28 +2229,8 @@
+     }
+     wrap.removeAttribute('data-compact');
+ 
+-    if (stylePref === 'compact') {
+-      const iconSize = syncCompactRowGeometry(btn);
+-      const ringBtn = document.createElement('button');
+-      ringBtn.type = 'button';
+-      ringBtn.className = isFetching ? 'ag-qb-compact-ring-btn ag-qb-spinning' : 'ag-qb-compact-ring-btn';
+-      const ringTip = isZh ? '点击刷新模型配额' : 'Click to refresh quotas';
+-      ringBtn.setAttribute('aria-label', ringTip);
+-      ringBtn.title = ringTip;
+-      ringBtn.style.width = `${iconSize}px`;
+-      ringBtn.style.height = `${iconSize}px`;
+-      ringBtn.appendChild(
+-        buildRingSvg(compactModel.outerPct, compactModel.innerPct, iconSize, { compactPalette: true })
+-      );
+-      ringBtn.addEventListener('click', (ev) => {
+-        ev.preventDefault();
+-        ev.stopPropagation();
+-        void fetchQuota(true);
+-      });
+-
+-      const textSpan = document.createElement('span');
+-      textSpan.className = 'ag-qb-compact-text';
+-      if (compactModel.segments.length === 0) {
++    const appendCompactSegments = (textSpan, model) => {
++      if (!model || model.segments.length === 0) {
+         const statusEl = document.createElement('span');
+         statusEl.className = 'ag-qb-compact-val';
+         statusEl.setAttribute('data-level', 'muted');
+@@ -2185,132 +2242,121 @@
+             ? '配额待同步'
+             : 'Quota pending';
+         textSpan.appendChild(statusEl);
+-      } else {
+-        for (let i = 0; i < compactModel.segments.length; i++) {
+-          const item = compactModel.segments[i];
+-          if (i > 0) {
+-            const sep = document.createElement('span');
+-            sep.className = 'ag-qb-compact-sep';
+-            sep.setAttribute('aria-hidden', 'true');
+-            sep.textContent = '·';
+-            textSpan.appendChild(sep);
+-          }
+-          const seg = document.createElement('span');
+-          seg.className = 'ag-qb-compact-seg';
+-          const kEl = document.createElement('span');
+-          kEl.className = 'ag-qb-compact-k';
+-          kEl.textContent = item.key;
+-          const vEl = document.createElement('span');
+-          vEl.className = 'ag-qb-compact-val';
+-          vEl.setAttribute('data-level', levelOfRemaining(item.pct));
+-          vEl.textContent = item.pct === null ? '--' : `${item.pct}%`;
+-          seg.appendChild(kEl);
+-          seg.appendChild(vEl);
+-          textSpan.appendChild(seg);
++        return;
++      }
++      for (let i = 0; i < model.segments.length; i++) {
++        const item = model.segments[i];
++        if (i > 0) {
++          const sep = document.createElement('span');
++          sep.className = 'ag-qb-compact-sep';
++          sep.setAttribute('aria-hidden', 'true');
++          sep.textContent = '·';
++          textSpan.appendChild(sep);
+         }
++        const seg = document.createElement('span');
++        seg.className = 'ag-qb-compact-seg';
++        const kEl = document.createElement('span');
++        kEl.className = 'ag-qb-compact-k';
++        kEl.textContent = item.key;
++        const vEl = document.createElement('span');
++        vEl.className = 'ag-qb-compact-val';
++        vEl.setAttribute('data-level', levelOfRemaining(item.pct));
++        vEl.textContent = item.pct === null ? '--' : `${item.pct}%`;
++        seg.appendChild(kEl);
++        seg.appendChild(vEl);
++        textSpan.appendChild(seg);
++      }
++    };
++
++    if (stylePref === 'compact') {
++      btn.removeAttribute('data-embedded-card');
++      btn.setAttribute('role', 'button');
++      btn.setAttribute('tabindex', '0');
++      const iconSize = syncCompactRowGeometry(btn);
++      if (!hasMultiPools) {
++        const ringBtn = document.createElement('button');
++        ringBtn.type = 'button';
++        ringBtn.className = isFetching ? 'ag-qb-compact-ring-btn ag-qb-spinning' : 'ag-qb-compact-ring-btn';
++        const ringTip = isZh ? '点击刷新模型配额' : 'Click to refresh quotas';
++        ringBtn.setAttribute('aria-label', ringTip);
++        ringBtn.title = ringTip;
++        ringBtn.style.width = `${iconSize}px`;
++        ringBtn.style.height = `${iconSize}px`;
++        ringBtn.appendChild(
++          buildRingSvg(compactModel.outerPct, compactModel.innerPct, iconSize, { compactPalette: true })
++        );
++        ringBtn.addEventListener('click', (ev) => {
++          ev.preventDefault();
++          ev.stopPropagation();
++          void fetchQuota(true);
++        });
++
++        const textSpan = document.createElement('span');
++        textSpan.className = 'ag-qb-compact-text';
++        appendCompactSegments(textSpan, compactModel);
++
++        btn.appendChild(ringBtn);
++        btn.appendChild(textSpan);
++        return;
+       }
+ 
+-      btn.appendChild(ringBtn);
+-      btn.appendChild(textSpan);
++      btn.style.height = '';
++      const miniSize = Math.max(12, iconSize - 2);
++      for (let gi = 0; gi < orderedGroups.length; gi++) {
++        const g = orderedGroups[gi];
++        const m = resolveCompactRingModel(g, isZh);
++        const rowEl = document.createElement('div');
++        rowEl.className = 'ag-qb-compact-row';
++        if (g === activeGroup) rowEl.setAttribute('data-active', '1');
++        if (g.description) rowEl.title = g.description;
++
++        if (gi === 0) {
++          const ringBtn = document.createElement('button');
++          ringBtn.type = 'button';
++          ringBtn.className = isFetching ? 'ag-qb-compact-ring-btn ag-qb-spinning' : 'ag-qb-compact-ring-btn';
++          const ringTip = isZh ? '点击刷新模型配额' : 'Click to refresh quotas';
++          ringBtn.setAttribute('aria-label', ringTip);
++          ringBtn.title = ringTip;
++          ringBtn.style.width = `${iconSize}px`;
++          ringBtn.style.height = `${iconSize}px`;
++          ringBtn.appendChild(buildRingSvg(m.outerPct, m.innerPct, iconSize, { compactPalette: true }));
++          ringBtn.addEventListener('click', (ev) => {
++            ev.preventDefault();
++            ev.stopPropagation();
++            void fetchQuota(true);
++          });
++          rowEl.appendChild(ringBtn);
++        } else {
++          const miniWrap = document.createElement('span');
++          miniWrap.className = 'ag-qb-compact-mini-ring';
++          miniWrap.style.width = `${iconSize}px`;
++          miniWrap.appendChild(buildRingSvg(m.outerPct, m.innerPct, miniSize, { compactPalette: true }));
++          rowEl.appendChild(miniWrap);
++        }
++
++        const poolEl = document.createElement('span');
++        poolEl.className = 'ag-qb-compact-pool';
++        poolEl.textContent = formatShortGroupName(g.displayName);
++        rowEl.appendChild(poolEl);
++
++        const textSpan = document.createElement('span');
++        textSpan.className = 'ag-qb-compact-text';
++        appendCompactSegments(textSpan, m);
++        rowEl.appendChild(textSpan);
++
++        btn.appendChild(rowEl);
++      }
+       return;
+     }
+ 
+     resetSidebarBtnInlineStyle(btn);
+-
+-    const appendResetLine = () => {
+-      const statusInfo = formatSidebarResetStatus({
+-        remWeekly,
+-        resetWeeklySec: weekBucket?.resetSec ?? null,
+-        rem5h,
+-        reset5hSec,
+-        prefer5h: getReset5hPref(),
+-        nowMs,
+-        isLoading: isFetching,
+-        hasError,
+-        hasData: quotaState.groups.length > 0,
+-        isZh
+-      });
+-      if (!statusInfo) return;
+-      const sub = document.createElement('div');
+-      sub.className = 'ag-qb-sub-reset';
+-      if (statusInfo.secondaryText) {
+-        sub.setAttribute('data-dual', '1');
+-        const s1 = document.createElement('span');
+-        s1.setAttribute('data-level', statusInfo.level || 'muted');
+-        s1.textContent = statusInfo.text;
+-        const sep = document.createElement('span');
+-        sep.className = 'ag-qb-sub-sep';
+-        sep.setAttribute('aria-hidden', 'true');
+-        sep.textContent = '|';
+-        const s2 = document.createElement('span');
+-        s2.setAttribute('data-level', statusInfo.secondaryLevel || 'muted');
+-        s2.textContent = statusInfo.secondaryText;
+-        sub.appendChild(s1);
+-        sub.appendChild(sep);
+-        sub.appendChild(s2);
+-      } else {
+-        sub.setAttribute('data-level', statusInfo.level || 'muted');
+-        sub.textContent = statusInfo.text;
+-      }
+-      btn.appendChild(sub);
+-    };
+-
+-    if (stylePref === 'ring') {
+-      const pair = document.createElement('div');
+-      pair.className = 'ag-qb-ring-pair';
+-
+-      const mkCell = (label, pct) => {
+-        const cell = document.createElement('div');
+-        cell.className = 'ag-qb-ring-cell';
+-        cell.appendChild(buildRingSvg(pct, null, 22));
+-        const meta = document.createElement('div');
+-        meta.className = 'ag-qb-ring-cell-meta';
+-        const k = document.createElement('span');
+-        k.className = 'ag-qb-ring-k';
+-        k.textContent = label;
+-        const v = document.createElement('span');
+-        v.className = 'ag-qb-pct-text';
+-        v.setAttribute('data-level', levelOfRemaining(pct));
+-        v.textContent = pct === null ? '--' : `${pct}%`;
+-        meta.appendChild(k);
+-        meta.appendChild(v);
+-        cell.appendChild(meta);
+-        return cell;
+-      };
+-
+-      pair.appendChild(mkCell(isZh ? '周限额' : 'Weekly', remWeekly));
+-      pair.appendChild(mkCell(isZh ? '5h限额' : '5h', rem5h));
+-      btn.appendChild(pair);
+-      appendResetLine();
+-      return;
++    btn.setAttribute('data-embedded-card', '1');
++    btn.removeAttribute('role');
++    btn.removeAttribute('tabindex');
++    if (tooltipOpen && tooltipAnchorKind === 'sidebar') {
++      closeTooltip();
+     }
+-
+-    const mkBarRow = (labelText, pct) => {
+-      const row = document.createElement('div');
+-      row.className = 'ag-qb-row';
+-      const lbl = document.createElement('span');
+-      lbl.className = 'ag-qb-label';
+-      lbl.textContent = labelText;
+-      const track = document.createElement('div');
+-      track.className = 'ag-qb-track';
+-      const fill = document.createElement('div');
+-      fill.className = 'ag-qb-fill';
+-      fill.setAttribute('data-level', levelOfRemaining(pct));
+-      fill.style.width = `${pct === null ? 0 : Math.max(0, Math.min(100, pct))}%`;
+-      track.appendChild(fill);
+-      const pctSpan = document.createElement('span');
+-      pctSpan.className = 'ag-qb-pct';
+-      pctSpan.setAttribute('data-level', levelOfRemaining(pct));
+-      pctSpan.textContent = pct === null ? '--' : `${pct}%`;
+-      row.appendChild(lbl);
+-      row.appendChild(track);
+-      row.appendChild(pctSpan);
+-      return row;
+-    };
+-
+-    btn.appendChild(mkBarRow(isZh ? '周限额' : 'Weekly', remWeekly));
+-    btn.appendChild(mkBarRow(isZh ? '5h限额' : '5h', rem5h));
+-    appendResetLine();
++    populateQuotaCardContent(btn, { embedded: true });
+   }
+ 
+   function findTitlebarMountContainer() {
+@@ -2467,28 +2513,10 @@
+     }
+   }
+ 
+-  function renderTooltip() {
+-    if (!tooltipOpen) return;
++  function populateQuotaCardContent(container, { embedded = false } = {}) {
++    if (!container) return;
+     const hooks = getHooks();
+-    try {
+-      hooks.onTooltipClose?.();
+-    } catch (e) {}
+-
+-    let tt = document.getElementById(TOOLTIP_ID);
+-    if (!tt) {
+-      tt = document.createElement('div');
+-      tt.id = TOOLTIP_ID;
+-      tt.setAttribute('role', 'dialog');
+-      tt.setAttribute('data-ag-quota-ui', '1');
+-      tt.addEventListener('mouseenter', cancelHoverClose);
+-      tt.addEventListener('mouseleave', () => {
+-        if (!tooltipPinned) scheduleHoverClose();
+-      });
+-      document.body?.appendChild(tt);
+-    }
+-    tt.setAttribute('data-open', '1');
+-    tt.setAttribute('data-visible', '1');
+-    tt.replaceChildren();
++    container.replaceChildren();
+ 
+     const isZh = isZhLang();
+     const nowMs = Date.now();
+@@ -2509,7 +2537,7 @@
+       badge.textContent = quotaState.account.tierLabel;
+       titleWrap.appendChild(badge);
+     }
+-    if (quotaState.account?.maskedEmail) {
++    if (!embedded && quotaState.account?.maskedEmail) {
+       const maskEl = document.createElement('span');
+       maskEl.className = 'ag-qb-acct-mask';
+       maskEl.textContent = quotaState.account.maskedEmail;
+@@ -2529,7 +2557,7 @@
+ 
+     head.appendChild(titleWrap);
+     head.appendChild(refreshBtn);
+-    tt.appendChild(head);
++    container.appendChild(head);
+ 
+     if (quotaState.groups.length === 0) {
+       const empty = document.createElement('div');
+@@ -2541,18 +2569,20 @@
+         : isZh
+           ? '暂无配额数据，点击右上角重试'
+           : 'No quota data yet. Click refresh to retry.';
+-      tt.appendChild(empty);
++      container.appendChild(empty);
+     } else {
+       const list = document.createElement('div');
+       list.className = 'ag-qb-pool-list';
+-      const globalGroup = findGlobalGroup(quotaState.groups);
++      const orderedGroups = orderSidebarGroups(quotaState.groups);
++      const globalGroup = orderedGroups[0] || findGlobalGroup(quotaState.groups);
+       const activeGroup = matchGroupForModel(quotaState.groups, activeModelLabel || readActiveModelName(), globalGroup);
+ 
+-      for (let i = 0; i < quotaState.groups.length; i++) {
+-        const g = quotaState.groups[i];
++      for (let i = 0; i < orderedGroups.length; i++) {
++        const g = orderedGroups[i];
+         const card = document.createElement('div');
+         card.className = 'ag-qb-pool-card';
+         if (g === activeGroup) card.setAttribute('data-active', '1');
++        if (g.description) card.title = g.description;
+ 
+         const gHead = document.createElement('div');
+         gHead.className = 'ag-qb-pool-head';
+@@ -2608,7 +2638,7 @@
+                 ? '已重置'
+                 : 'Reset';
+             cell.title = `${item.label} · ${isZh ? '剩余 ' : ''}${pctText} · ${fullResetDesc}`;
+-            cell.appendChild(buildRingSvg(pct, null, 28));
++            cell.appendChild(buildRingSvg(pct, null, embedded ? 22 : 28));
+ 
+             const meta = document.createElement('div');
+             meta.className = 'ag-qb-tt-ring-meta';
+@@ -2720,7 +2750,7 @@
+         }
+         list.appendChild(card);
+       }
+-      tt.appendChild(list);
++      container.appendChild(list);
+     }
+ 
+     const foot = document.createElement('div');
+@@ -2738,7 +2768,7 @@
+     modelsBtn.textContent = isZh ? '模型与用量' : 'Models & Usage';
+     modelsBtn.addEventListener('click', (ev) => {
+       ev.stopPropagation();
+-      closeTooltip();
++      if (!embedded) closeTooltip();
+       openModelsSettingsTab();
+     });
+     actions.appendChild(modelsBtn);
+@@ -2752,7 +2782,7 @@
+       taBtn.textContent = isZh ? 'Token 统计' : 'Token Stats';
+       taBtn.addEventListener('click', (ev) => {
+         ev.stopPropagation();
+-        closeTooltip();
++        if (!embedded) closeTooltip();
+         try {
+           window.__ag_open_token_analytics_tab();
+         } catch (e) {}
+@@ -2762,7 +2792,7 @@
+     }
+ 
+     foot.appendChild(actions);
+-    tt.appendChild(foot);
++    container.appendChild(foot);
+ 
+     if (typeof hooks.renderTooltipFooter === 'function') {
+       try {
+@@ -2776,6 +2806,30 @@
+     }
+   }
+ 
++  function renderTooltip() {
++    if (!tooltipOpen) return;
++    const hooks = getHooks();
++    try {
++      hooks.onTooltipClose?.();
++    } catch (e) {}
++
++    let tt = document.getElementById(TOOLTIP_ID);
++    if (!tt) {
++      tt = document.createElement('div');
++      tt.id = TOOLTIP_ID;
++      tt.setAttribute('role', 'dialog');
++      tt.setAttribute('data-ag-quota-ui', '1');
++      tt.addEventListener('mouseenter', cancelHoverClose);
++      tt.addEventListener('mouseleave', () => {
++        if (!tooltipPinned) scheduleHoverClose();
++      });
++      document.body?.appendChild(tt);
++    }
++    tt.setAttribute('data-open', '1');
++    tt.setAttribute('data-visible', '1');
++    populateQuotaCardContent(tt, { embedded: false });
++  }
++
+   function renderAll() {
+     if (disposed || ctx?.config?.enabled === false || ctx?.modules?.quotaBar === false) return;
+     renderSidebarWidget();
+diff --git c/quota-bar.test.mjs w/quota-bar.test.mjs
+index 4cdc52a..726f615 100644
+--- c/quota-bar.test.mjs
++++ w/quota-bar.test.mjs
+@@ -51,7 +51,9 @@ function loadLogicHelpers() {
+       resolveCompactRingModel,
+       encodePrefsCookieValue,
+       parsePrefsCookieString,
+-      mergeStoredPrefs
++      mergeStoredPrefs,
++      orderSidebarGroups,
++      collectGroupDisplayBuckets
+     };`,
+   );
+   return factory();
+@@ -1301,3 +1303,315 @@ test('upstreamSkin toggle: defaults to local style, persists 5-field cookie, and
+   assert.ok(css.includes('#ag-sidebar-quota-wrap:not([data-ui-skin="upstream"]) #ag-sidebar-quota-btn'));
+   assert.ok(css.includes('#ag-sidebar-quota-wrap[data-compact="1"]:not([data-ui-skin="upstream"]) #ag-sidebar-quota-btn'));
+ });
++
++test('multi-pool sidebar card displays Gemini, Claude / GPT (Opus), and Argon in bar, ring, and compact modes', async () => {
++  const h = loadLogicHelpers();
++  const rawGroups = [
++    {
++      displayName: 'Claude / GPT',
++      description: 'Claude Opus 4.5, Claude Sonnet 4.5, GPT-OSS',
++      buckets: [
++        { bucketId: '3p-weekly', window: 'weekly', remainingFraction: 0.91, resetSec: Math.floor(Date.now() / 1000) + 86400 },
++        { bucketId: '3p-5h', window: '5h', remainingFraction: 0.2, resetSec: Math.floor(Date.now() / 1000) + 1800 },
++      ],
++    },
++    {
++      displayName: 'Gemini Models',
++      description: 'Gemini 4',
++      buckets: [
++        { bucketId: 'gemini-weekly', window: 'weekly', remainingFraction: 0.72, resetSec: Math.floor(Date.now() / 1000) + 172800 },
++        { bucketId: 'gemini-5h', window: '5h', remainingFraction: 0.85, resetSec: Math.floor(Date.now() / 1000) + 3600 },
++      ],
++    },
++    {
++      displayName: 'Argon',
++      description: 'Gemini 4 Argon',
++      buckets: [
++        { bucketId: 'argon-weekly', window: 'weekly', remainingFraction: 0.55, resetSec: Math.floor(Date.now() / 1000) + 86400 },
++      ],
++    },
++  ];
++  const ordered = h.orderSidebarGroups(rawGroups);
++  assert.deepEqual(
++    ordered.map((g) => g.displayName),
++    ['Gemini Models', 'Claude / GPT', 'Argon']
++  );
++  assert.deepEqual(
++    h.collectGroupDisplayBuckets(ordered[1], true).map((b) => [b.label, b.pct]),
++    [
++      ['周限额', 91],
++      ['5h限额', 20],
++    ]
++  );
++
++  const src = readFileSync(JS_PATH, 'utf8');
++  const elementsById = new Map();
++  const storageMap = new Map();
++
++  class MockEl {
++    constructor(tag = 'div') {
++      this.tagName = tag.toUpperCase();
++      this.nodeType = 1;
++      this.style = {};
++      this.attrs = new Map();
++      this.children = [];
++      this.className = '';
++      this.textContent = '';
++      this.title = '';
++      this.parentElement = null;
++      this.listeners = new Map();
++    }
++    set id(v) {
++      if (this._id && elementsById.get(this._id) === this) elementsById.delete(this._id);
++      this._id = v;
++      if (v) elementsById.set(v, this);
++    }
++    get id() {
++      return this._id || '';
++    }
++    get firstElementChild() {
++      return this.children[0] || null;
++    }
++    get nextElementSibling() {
++      if (!this.parentElement) return null;
++      const idx = this.parentElement.children.indexOf(this);
++      return idx >= 0 ? this.parentElement.children[idx + 1] || null : null;
++    }
++    setAttribute(k, v) {
++      this.attrs.set(k, String(v));
++      if (k === 'id') this.id = String(v);
++    }
++    getAttribute(k) {
++      return this.attrs.has(k) ? this.attrs.get(k) : null;
++    }
++    hasAttribute(k) {
++      return this.attrs.has(k);
++    }
++    removeAttribute(k) {
++      this.attrs.delete(k);
++    }
++    appendChild(c) {
++      c.parentElement = this;
++      this.children.push(c);
++      return c;
++    }
++    insertBefore(c, ref) {
++      c.parentElement = this;
++      const idx = ref ? this.children.indexOf(ref) : -1;
++      if (idx >= 0) this.children.splice(idx, 0, c);
++      else this.children.push(c);
++      return c;
++    }
++    replaceChildren() {
++      for (const ch of this.children) ch.parentElement = null;
++      this.children = [];
++    }
++    remove() {
++      if (this.parentElement) {
++        const idx = this.parentElement.children.indexOf(this);
++        if (idx >= 0) this.parentElement.children.splice(idx, 1);
++        this.parentElement = null;
++      }
++      if (this._id && elementsById.get(this._id) === this) elementsById.delete(this._id);
++    }
++    addEventListener(type, fn) {
++      if (!this.listeners.has(type)) this.listeners.set(type, []);
++      this.listeners.get(type).push(fn);
++    }
++    removeEventListener() {}
++    dispatch(type, ev = {}) {
++      const event = {
++        type,
++        target: ev.target || this,
++        defaultPrevented: false,
++        stopped: false,
++        preventDefault() {
++          this.defaultPrevented = true;
++        },
++        stopPropagation() {
++          this.stopped = true;
++        },
++        ...ev,
++      };
++      let cur = this;
++      while (cur && !event.stopped) {
++        for (const fn of cur.listeners.get(type) || []) {
++          fn(event);
++        }
++        cur = type === 'mouseenter' || type === 'mouseleave' ? null : cur.parentElement;
++      }
++      return event;
++    }
++    matchesClass(cls) {
++      return String(this.className || '').split(/\s+/).includes(cls);
++    }
++    querySelector(sel) {
++      for (const ch of this.children) {
++        if (sel.startsWith('.') && ch.matchesClass(sel.slice(1))) return ch;
++        if (sel === 'svg' && ch.tagName === 'SVG') return ch;
++        const found = ch.querySelector(sel);
++        if (found) return found;
++      }
++      return null;
++    }
++    querySelectorAll(sel) {
++      const out = [];
++      for (const ch of this.children) {
++        if (sel === 'span' && ch.tagName === 'SPAN') out.push(ch);
++        else if (sel.startsWith('.') && ch.matchesClass(sel.slice(1))) out.push(ch);
++        out.push(...ch.querySelectorAll(sel));
++      }
++      return out;
++    }
++    closest() {
++      return null;
++    }
++    getBoundingClientRect() {
++      return { width: 240, height: 32, left: 8, top: 600, right: 248, bottom: 632 };
++    }
++  }
++
++  function collectAllText(el) {
++    let txt = el.textContent || '';
++    for (const ch of el.children || []) {
++      const sub = collectAllText(ch);
++      if (sub) txt += (txt ? ' ' : '') + sub;
++    }
++    return txt;
++  }
++
++  const rootEl = new MockEl('div');
++  rootEl.id = 'root';
++  const sidebarParent = new MockEl('div');
++  const settingsBtn = new MockEl('button');
++  sidebarParent.appendChild(settingsBtn);
++
++  let fetchCalls = 0;
++  const mockCloudCodeService = {
++    async retrieveUserQuotaSummary() {
++      fetchCalls += 1;
++      return {
++        response: {
++          groups: rawGroups.map((g) => ({
++            displayName: g.displayName,
++            description: g.description,
++            buckets: g.buckets.map((b) => ({
++              bucketId: b.bucketId,
++              window: b.window,
++              remaining: { case: 'remainingFraction', value: b.remainingFraction },
++              resetTime: { seconds: b.resetSec },
++            })),
++          })),
++        },
++      };
++    },
++  };
++  rootEl['__reactContainer$test'] = {
++    current: {
++      memoizedProps: { value: { core: { cloudCodeService: mockCloudCodeService } } },
++    },
++  };
++
++  const sandbox = {
++    console,
++    Date,
++    Math,
++    JSON,
++    Number,
++    String,
++    Boolean,
++    Array,
++    Object,
++    WeakSet,
++    Map,
++    Set,
++    Element: MockEl,
++    performance: { now: () => Date.now() },
++    setTimeout,
++    clearTimeout,
++    setInterval: () => 1,
++    clearInterval: () => {},
++    document: {
++      hidden: false,
++      visibilityState: 'visible',
++      documentElement: new MockEl('html'),
++      body: new MockEl('body'),
++      getElementById: (id) => elementsById.get(id) || null,
++      querySelector: (sel) => (sel === '[data-testid="settings-button"]' ? settingsBtn : null),
++      querySelectorAll: () => [],
++      createElement: (tag) => new MockEl(tag),
++      createElementNS: (_ns, tag) => new MockEl(tag),
++      addEventListener() {},
++      removeEventListener() {},
++    },
++    window: null,
++  };
++  sandbox.window = {
++    location: { protocol: 'vscode-file:' },
++    innerWidth: 1280,
++    innerHeight: 800,
++    localStorage: {
++      getItem: (k) => (storageMap.has(k) ? storageMap.get(k) : null),
++      setItem: (k, v) => storageMap.set(k, String(v)),
++    },
++    addEventListener() {},
++    removeEventListener() {},
++  };
++  sandbox.window.top = sandbox.window;
++
++  const cleanups = [];
++  const ctx = {
++    config: { enabled: true },
++    modules: { metrics: false, quotaBar: true, tokenAnalytics: false },
++    onCleanup: (fn) => cleanups.push(fn),
++  };
++  const compiled = vm.runInNewContext(`(function(ctx, boot) {\n${src}\n})`, sandbox);
++  compiled(ctx, ctx);
++  await new Promise((r) => setTimeout(r, 30));
++  assert.equal(fetchCalls, 1);
++
++  const btn = elementsById.get('ag-sidebar-quota-btn');
++  assert.ok(btn, 'sidebar quota btn must exist');
++
++  for (const mode of ['bar', 'ring']) {
++    sandbox.window.__ag_set_quota_prefs_fn({ style: mode }, true);
++    const curBtn = elementsById.get('ag-sidebar-quota-btn');
++    assert.equal(curBtn.getAttribute('data-embedded-card'), '1', `${mode} mode must embed detail card in sidebar`);
++    const txt = collectAllText(curBtn);
++    assert.match(txt, /模型配额/, `${mode} mode must render card header`);
++    assert.match(txt, /模型与用量/, `${mode} mode must render footer Models & Usage button`);
++    assert.match(txt, /Gemini/, `${mode} mode must show Gemini pool`);
++    assert.match(txt, /Claude \/ GPT/, `${mode} mode must show Claude / GPT pool`);
++    assert.match(txt, /Argon/, `${mode} mode must show Argon pool`);
++    assert.match(txt, /72(\.0)?%/, `${mode} mode must show Gemini weekly 72%`);
++    assert.match(txt, /91(\.0)?%/, `${mode} mode must show Claude / GPT weekly 91%`);
++    assert.match(txt, /20(\.0)?%/, `${mode} mode must show Claude / GPT 5h 20%`);
++    assert.match(txt, /55(\.0)?%/, `${mode} mode must show Argon 55%`);
++
++    curBtn.dispatch('mouseenter');
++    curBtn.dispatch('click');
++    assert.equal(
++      elementsById.get('ag-quota-tooltip')?.getAttribute('data-open') || null,
++      null,
++      `${mode} embedded sidebar card must not open redundant floating tooltip`
++    );
++  }
++
++  const embeddedRefresh = elementsById.get('ag-sidebar-quota-btn').querySelector('.ag-qb-icon-btn');
++  assert.ok(embeddedRefresh, 'embedded card must include clickable refresh button');
++  embeddedRefresh.dispatch('click');
++  await new Promise((r) => setTimeout(r, 30));
++  assert.equal(fetchCalls, 2, 'clicking embedded refresh button must trigger force refresh');
++
++  sandbox.window.__ag_set_quota_prefs_fn({ style: 'compact' }, true);
++  const compactBtn = elementsById.get('ag-sidebar-quota-btn');
++  assert.equal(compactBtn.getAttribute('data-embedded-card'), null, 'compact mode must not use embedded card');
++  assert.equal(compactBtn.getAttribute('data-multi'), '1', 'compact multi-pool mode must set data-multi');
++  const compactTxt = collectAllText(compactBtn);
++  assert.match(compactTxt, /Gemini/);
++  assert.match(compactTxt, /Claude \/ GPT/);
++  assert.match(compactTxt, /Argon/);
++  assert.ok(compactBtn.querySelector('.ag-qb-compact-ring-btn'), 'compact multi-pool mode must preserve clickable refresh ring button');
++
++  for (const c of cleanups) c();
++});
